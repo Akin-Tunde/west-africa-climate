@@ -1,0 +1,13 @@
+# west-africa-climate — analysis environment
+# Tested on Python 3.11 / 3.12 (Ubuntu 24.04). Fits within ~4 GB RAM.
+# cartopy is pinned: 0.24.1 pairs reliably with matplotlib 3.10 (gridliner
+# rendering bug in 0.25/shapely 2.1+ combinations).
+matplotlib==3.10.0
+cartopy==0.24.1
+numpy>=1.26,<2.1
+scipy>=1.12,<1.15
+pandas>=2.2,<2.3
+xarray>=2024.1
+netCDF4>=1.6
+scikit-learn>=1.4
+nbformat>=5.9

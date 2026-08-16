@@ -1,0 +1,16 @@
+# Data (large binaries; re-download via src/ scripts)
+data/raw/
+data/processed/
+*.nc
+*.npy
+*.npz
+
+# Logs and runtime
+nohup.out
+logs/*.log
+__pycache__/
+*.pyc
+
+# Environment
+venv/
+.venv/
